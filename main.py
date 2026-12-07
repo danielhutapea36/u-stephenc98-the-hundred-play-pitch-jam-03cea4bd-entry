@@ -30,9 +30,9 @@ CORE_LOOP = (
 )
 
 WHY_REPLAY = (
-    "Every run the bins deal a different mix of scraps, so the "
-    "creatures that hatch and the garden they feed are never the "
-    "same twice."
+    "Every run the bins deal a different mix of scraps, so new "
+    "creatures hatch and the garden they feed turns out different "
+    "each time."
 )
 
 
